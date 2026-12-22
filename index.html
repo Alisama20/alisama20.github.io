@@ -685,7 +685,7 @@
     <a class="cat-em" href="#vlasov">⚡ Collisionless Plasma · Vlasov–Maxwell</a>
     <a class="cat-em" href="#mom">🌐 Computational Electromagnetics · Method of Moments</a>
     <a class="cat-quantum" href="#dmc">🎲 Quantum Monte Carlo · Harmonic Bosons</a>
-    <a class="cat-quantum" href="#tdse">🌊 Quantum Dynamics · Schrödinger Equation</a>
+    <a class="cat-quantum" href="#tdse">🌊 qcranknicolson · Quantum tunnelling</a>
     <a class="cat-spectral" href="#helmholtz">📐 Spectral Methods · Helmholtz Equation</a>
     <a class="cat-nbody" href="#nbody">🌌 N-body Dynamics · Molecular &amp; Planetary</a>
     <a class="cat-quantum" href="#quantum-transport">🔬 Quantum Transport · Nanoelectronics</a>
@@ -805,12 +805,12 @@
   <div class="project" id="tdse">
     <div class="project-inner reverse">
       <div class="project-text">
-        <h3><a href="https://github.com/Alisama20/Crank-Nicolson-solution-of-the-time-dependent-Schrodinger-equation">🌊 Quantum Dynamics · Schrödinger Equation</a></h3>
-        <p>Cayley (Crank–Nicolson) integrator for the 1D time-dependent Schrödinger equation. Exact norm conservation, transmission coefficient T(λ) vs analytical formula, and Monte Carlo quantum measurement simulation.</p>
+        <h3><a href="https://github.com/Alisama20/qcranknicolson">🌊 qcranknicolson · Quantum scattering &amp; tunnelling</a></h3>
+        <p>Python library for quantum scattering and tunnelling in one dimension, with the Crank–Nicolson method. Waves leave the grid without reflection, the mass can change with position, and the transmission of any potential comes directly from the energy. Tested against closed forms.</p>
       </div>
       <div class="project-img">
-        <img src="https://raw.githubusercontent.com/Alisama20/Crank-Nicolson-solution-of-the-time-dependent-Schrodinger-equation/master/figures/wavepacket_high.png" alt="Wave packet"/>
-        <figcaption>Gaussian wave packet scattering off a rectangular barrier</figcaption>
+        <img src="https://raw.githubusercontent.com/Alisama20/qcranknicolson/main/docs/images/tunnelling.gif" alt="A wave packet hits a barrier"/>
+        <figcaption>A packet hits a barrier as high as its energy. Both parts leave the grid without reflection</figcaption>
       </div>
     </div>
   </div>
