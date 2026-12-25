@@ -693,7 +693,7 @@
     <a class="cat-mc" href="#critical">📈 surfgrowth · Surface Growth</a>
     <a class="cat-quantum" href="#fft">🔢 qfsplitstep · Schrödinger solver</a>
     <a class="cat-mc" href="#egt">🧬 Stochastic Evolutionary Game Theory</a>
-    <a class="cat-nano" href="#mosfet-noise">📡 MOSFET 1/f Noise · McWhorter Model</a>
+    <a class="cat-nano" href="#mosfet-noise">📡 flickernoise · Noise of Transistors</a>
     <a class="cat-nano" href="#fram">🧲 FRAM Cell · Landau-Khalatnikov Model</a>
     <a class="cat-mc" href="#ising">🧲 magmats · Magnetic Materials</a>
     <a class="cat-em" href="#pml-fdtd">📡 fdtdpml · Electromagnetic waves</a>
@@ -909,12 +909,12 @@
   <div class="project" id="mosfet-noise">
     <div class="project-inner reverse">
       <div class="project-text">
-        <h3><a href="https://github.com/Alisama20/MOSFET-1f-Noise-Characterization">📡 MOSFET 1/f Noise · McWhorter Model</a></h3>
-        <p>Experimental characterization of 1/f (flicker) noise in MOSFETs using an HP 35670A FFT spectrum analyzer. Extracts oxide trap density N_T(E_f) from drain current noise spectra via the McWhorter model, both with and without mobility correlation. Includes transfer curve analysis, 1/f spectral fitting across 21 bias points, and comparison of theoretical models against experimental data.</p>
+        <h3><a href="https://github.com/Alisama20/flickernoise">📡 flickernoise · Noise of Transistors</a></h3>
+        <p>Python library that goes from the <strong>noise</strong> of a transistor to the defects of its oxide. It takes a measured signal or spectrum, separates the 1/f noise, the white noise and the single traps, and gives the density of traps with <strong>errors that are true</strong>: the right value is inside them 68&nbsp;% of the times. If the model is not right, it says so. In eleven published spectra of a MoS₂ transistor it finds the same exponents as the authors, and also the hum of the mains. For short transistors it works together with <a href="https://github.com/Alisama20/opentcad">opentcad</a>, where the usual formula finds up to <strong>two times</strong> the right number of traps.</p>
       </div>
       <div class="project-img">
-        <img src="https://raw.githubusercontent.com/Alisama20/MOSFET-1f-Noise-Characterization/master/figures/spectra.png" alt="1/f noise spectra"/>
-        <figcaption>Drain current noise spectra S_Id(f) for 20 gate bias points — 1/f behaviour across full range</figcaption>
+        <img src="https://raw.githubusercontent.com/Alisama20/flickernoise/main/docs/images/one_trap.png" alt="The current with one, ten and a thousand traps, and their spectra"/>
+        <figcaption>The current with one trap jumps between two values, and with a thousand it is a 1/f noise. Below, their spectra with the fits</figcaption>
       </div>
     </div>
   </div>
@@ -988,7 +988,7 @@
     <div class="project-inner reverse">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/opentcad">🖥️ opentcad · Simulation of Transistors</a></h3>
-        <p>Python library that simulates <strong>transistors</strong>, diodes and other semiconductor devices in two dimensions. Choose the sizes, the doping and the metal of the gate, or draw your own device with rectangles, and it solves the electric potential, the electrons and the holes together. The derivatives are <strong>automatic</strong>, so a new model of the silicon is only a function. It gives the same currents as another open simulator in <strong>six digits</strong>, the curves of a commercial solver within 3 %, and it is also compared with exact solutions and with measurements. Then it joins the transistors in <strong>circuits</strong> and follows them in time: how fast a logic gate is, how much energy it needs, and how much noise a memory cell can have.</p>
+        <p>Python library that simulates <strong>transistors</strong>, diodes and other semiconductor devices in two dimensions. Choose the sizes, the doping and the metal of the gate, or draw your own device with rectangles, and it solves the electric potential, the electrons and the holes together. The derivatives are <strong>automatic</strong>, so a new model of the silicon is only a function. It gives the same currents as another open simulator in <strong>six digits</strong>, the curves of a commercial solver within 3 %, and it is also compared with exact solutions and with measurements. Then it joins the transistors in <strong>circuits</strong> and follows them in time: how fast a logic gate is, how much energy it needs, and how much noise a memory cell can have. It also finds the <strong>noise of the current</strong>: how much of it comes from heat, and how much from each defect of the oxide.</p>
       </div>
       <div class="project-img">
         <img src="https://raw.githubusercontent.com/Alisama20/opentcad/main/docs/images/overview.png" alt="The electrons in a transistor, and its currents"/>
