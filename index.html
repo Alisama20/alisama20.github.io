@@ -693,6 +693,7 @@
     <a class="cat-mc" href="#critical">📈 surfgrowth · Surface Growth</a>
     <a class="cat-quantum" href="#fft">🔢 qfsplitstep · Schrödinger solver</a>
     <a class="cat-mc" href="#egt">🧬 gametheorykit · Game Theory</a>
+    <a class="cat-mc" href="#annealing">🔥 annealkit · Optimisation</a>
     <a class="cat-nano" href="#mosfet-noise">📡 flickernoise · Noise of Transistors</a>
     <a class="cat-nano" href="#fram">🧲 FRAM Cell · Landau-Khalatnikov Model</a>
     <a class="cat-mc" href="#ising">🧲 magmats · Magnetic Materials</a>
@@ -906,8 +907,21 @@
     </div>
   </div>
 
-  <div class="project" id="mosfet-noise">
+  <div class="project" id="annealing">
     <div class="project-inner reverse">
+      <div class="project-text">
+        <h3><a href="https://github.com/Alisama20/annealkit">🔥 annealkit · Optimisation</a></h3>
+        <p>Python library to minimise <strong>anything that you can write</strong> as a function: the order of some jobs, the seats of a dinner, the place of some machines or the shortest trip. It cools the problem slowly, as a metal that becomes a crystal, and it finds the temperatures alone. It gets the best known results in published problems of tours, factories and networks. It also measures the <strong>specific heat</strong> and the entropy of a problem, and for the travelling salesman it has a theory with no parameters that gives the same curve. Install it with <code>pip install annealkit</code>.</p>
+      </div>
+      <div class="project-img">
+        <img src="https://raw.githubusercontent.com/Alisama20/annealkit/main/docs/images/salesman.png" alt="A tour of 400 places at three temperatures, and its length and specific heat"/>
+        <figcaption>A tour of 400 places, from hot to cold. Below, its length and its specific heat: the simulation (points) and the theory (line)</figcaption>
+      </div>
+    </div>
+  </div>
+
+  <div class="project" id="mosfet-noise">
+    <div class="project-inner">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/flickernoise">📡 flickernoise · Noise of Transistors</a></h3>
         <p>Python library that goes from the <strong>noise</strong> of a transistor to the defects of its oxide. It takes a measured signal or spectrum, separates the 1/f noise, the white noise and the single traps, and gives the density of traps with <strong>errors that are true</strong>: the right value is inside them 68&nbsp;% of the times. If the model is not right, it says so. In eleven published spectra of a MoS₂ transistor it finds the same exponents as the authors, and also the hum of the mains. For short transistors it works together with <a href="https://github.com/Alisama20/opentcad">opentcad</a>, where the usual formula finds up to <strong>two times</strong> the right number of traps.</p>
@@ -920,7 +934,7 @@
   </div>
 
   <div class="project" id="fram">
-    <div class="project-inner">
+    <div class="project-inner reverse">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/FRAM-Ferroelectric-Memory-Simulation">🧲 FRAM Cell · Landau-Khalatnikov Model</a></h3>
         <p>Numerical simulation of a ferroelectric RAM (FRAM) cell based on HfO₂ using the Landau-Devonshire free energy and Landau-Khalatnikov polarisation dynamics. Simulates the P-E hysteresis loop, the full Write → Wait → Read operation sequence (including destructive read detection via current pulses), and the ferroelectric phase transition P_r(T) near the Curie temperature.</p>
@@ -933,7 +947,7 @@
   </div>
 
   <div class="project" id="ising">
-    <div class="project-inner reverse">
+    <div class="project-inner">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/magmats">🧲 magmats · Magnetic Materials</a></h3>
         <p>Python library that goes from the exchange between atoms to the properties of a magnet, in real units and with errors: the Curie temperature, the magnetization and the heat capacity at any temperature and field, and the cooling of a magnetic refrigerator. It works with ferromagnets, antiferromagnets and ferrimagnets, and it reads the exchange that TB2J calculates from first principles. The Curie temperature of iron is 1049 K, and the measured one is 1044 K.</p>
@@ -946,7 +960,7 @@
   </div>
 
   <div class="project" id="pml-fdtd">
-    <div class="project-inner">
+    <div class="project-inner reverse">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/fdtdpml">📡 fdtdpml · Electromagnetic waves &amp; absorbing layers</a></h3>
         <p>Python library for electromagnetic waves in one, two and three dimensions, with finite differences in the time domain (FDTD). Waves leave the grid through perfectly matched layers. The reflection of a layer is known before the simulation for any frequency and angle, and the library finds the best layer for each problem. Tested against closed forms.</p>
@@ -959,7 +973,7 @@
   </div>
 
   <div class="project" id="complex-nets">
-    <div class="project-inner reverse">
+    <div class="project-inner">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/netdyn">🧠 netdyn · Dynamics on Networks</a></h3>
         <p>Python library that simulates what happens in a network, with PyTorch: epidemics, neurons, opinions, ecosystems and power grids. It simulates many cases at once on the processor or on a <strong>graphics card</strong>, finds the states of <strong>equilibrium</strong> and says whether they are stable, and gives the <strong>gradient</strong> of the result. A new model needs only a few lines. It also <strong>finds the links</strong> of a network from the signals of its nodes: in an experiment with 28 circuits it found the wires, and also some that seem to be in the wrong place. With the <strong>real contacts</strong> of a conference it repeats a published epidemic, and shows who should get a vaccine first.</p>
@@ -972,7 +986,7 @@
   </div>
 
   <div class="project" id="pimc">
-    <div class="project-inner">
+    <div class="project-inner reverse">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/Path-Integral-Monte-Carlo">⚛️ Path Integral Monte Carlo · Quantum Mechanics</a></h3>
         <p>Lattice Monte Carlo simulation of quantum mechanics in Euclidean (imaginary) time, following Creutz &amp; Freedman (1981). Implements the Metropolis algorithm on a discrete path-integral lattice to compute ground-state wavefunctions, energy levels, external-source response, renormalised effective potentials, and instanton (kink) configurations in the double-well potential. Numba JIT-compiled; validated against exact analytical results and the Blankenbecler-DeGrand-Sugar benchmark.</p>
@@ -985,7 +999,7 @@
   </div>
 
   <div class="project" id="mosfet-tcad">
-    <div class="project-inner reverse">
+    <div class="project-inner">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/opentcad">🖥️ opentcad · Simulation of Transistors</a></h3>
         <p>Python library that simulates <strong>transistors</strong>, diodes and other semiconductor devices in two dimensions. Choose the sizes, the doping and the metal of the gate, or draw your own device with rectangles, and it solves the electric potential, the electrons and the holes together. The derivatives are <strong>automatic</strong>, so a new model of the silicon is only a function. It gives the same currents as another open simulator in <strong>six digits</strong>, the curves of a commercial solver within 3 %, and it is also compared with exact solutions and with measurements. Then it joins the transistors in <strong>circuits</strong> and follows them in time: how fast a logic gate is, how much energy it needs, and how much noise a memory cell can have. It also finds the <strong>noise of the current</strong>: how much of it comes from heat, and how much from each defect of the oxide.</p>
