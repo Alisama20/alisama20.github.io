@@ -924,11 +924,11 @@
     <div class="project-inner">
       <div class="project-text">
         <h3><a href="https://github.com/Alisama20/flickernoise">📡 flickernoise · Noise of Transistors</a></h3>
-        <p>Python library that goes from the <strong>noise</strong> of a transistor to the defects of its oxide. It takes a measured signal or spectrum, separates the 1/f noise, the white noise and the single traps, and gives the density of traps with <strong>errors that are true</strong>: the right value is inside them 68&nbsp;% of the times. If the model is not right, it says so. In eleven published spectra of a MoS₂ transistor it finds the same exponents as the authors, and also the hum of the mains. For short transistors it works together with <a href="https://github.com/Alisama20/opentcad">opentcad</a>, where the usual formula finds up to <strong>two times</strong> the right number of traps.</p>
+        <p>Python library that goes from the <strong>noise</strong> of a transistor to the defects of its oxide. It takes a measured signal or spectrum, separates the 1/f noise, the white noise and the single traps, and gives the density of traps with <strong>errors that are true</strong>: the right value is inside them 68&nbsp;% of the times. If the model is not right, it says so. In eleven published spectra of a MoS₂ transistor it finds the same exponents as the authors, and also the hum of the mains. In a small transistor it finds each trap one by one from the jumps of the current, also under 1/f noise: in 84 signals without traps the usual method finds one in all of them, and this one in none. For short transistors it works together with <a href="https://github.com/Alisama20/opentcad">opentcad</a>, where the usual formula finds up to <strong>two times</strong> the right number of traps.</p>
       </div>
       <div class="project-img">
-        <img src="https://raw.githubusercontent.com/Alisama20/flickernoise/main/docs/images/one_trap.png" alt="The current with one, ten and a thousand traps, and their spectra"/>
-        <figcaption>The current with one trap jumps between two values, and with a thousand it is a 1/f noise. Below, their spectra with the fits</figcaption>
+        <img src="https://raw.githubusercontent.com/Alisama20/flickernoise/main/docs/images/jumps.png" alt="The current of a transistor of 28 nm with its jumps, and its spectra before and after the radiation"/>
+        <figcaption>The jumps of two traps in a transistor of 28 nm. They give the spectrum that was measured apart, before and after a dose of radiation</figcaption>
       </div>
     </div>
   </div>
